@@ -14,3 +14,8 @@
 
 * Logged in users able to comment on posts.
 * Logged in users can delete or edit their comments.
+
+## Likes
+
+* Logged in users can like a post.
+* Logged in users can unlike a post.
