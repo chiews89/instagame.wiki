@@ -22,8 +22,8 @@
 
 ## Posts
 
-- As a logged-in user, I want to be able to create posts.
-- I want to be able to add a caption to my posts if I want.
+- As a logged-in user, I want to be able to post images.
+- I want to be able to add a captions to my posts if I want.
 - I want to be able to delete or edit any posts that I create.
 
 ## Comments
