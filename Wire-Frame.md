@@ -15,3 +15,7 @@
 ## Profile Page
 
 ![image](https://user-images.githubusercontent.com/90011085/158428681-a4fb7017-587b-4e58-847c-a0db26e682d7.png)
+
+## Create Post Modal
+
+![image](https://user-images.githubusercontent.com/90011085/158429120-9414215f-5a55-4644-bd31-2e9fe9839aa2.png)
