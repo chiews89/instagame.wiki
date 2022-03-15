@@ -30,3 +30,8 @@
 
 - As a logged-in user, I want to be able to comment on posts.
 - I want to be able to edit or delete any comments that I made on any posts.
+
+## Likes
+
+- As a logged-in user, I want to be able to like a post.
+- As a logged-in user, if i change my mind, i want to be able to unlike a post.
